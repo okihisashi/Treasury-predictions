@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:55:36.867Z",
+  "updated_at": "2026-12-09T11:21:34.034Z",
   "asset": "SOL",
   "method": "B (probability-weighted, capped extremes)",
   "method_parameters": {
@@ -12,14 +12,14 @@
     "polymarket_event_title": "What price will Solana hit in 2026?",
     "coingecko_id": "solana"
   },
-  "current_price_usd": 59.89,
+  "current_price_usd": 60.49,
   "resolution_date": "2027-01-01T00:00:00.000Z",
-  "months_to_resolution": 0.77,
+  "months_to_resolution": 0.74,
   "raw_markets": [
     {
       "question": "Will Solana reach $140 by December 31, 2026?",
       "slug": "will-solana-reach-140-by-december-31-2026-from-june-8",
-      "yes_probability": 0.0105,
+      "yes_probability": 0.0085,
       "volume": 179027.20096000002,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 140,
@@ -30,8 +30,8 @@
     {
       "question": "Will Solana dip to $50 by December 31, 2026?",
       "slug": "will-solana-dip-to-50-by-december-31-2026-from-june-8",
-      "yes_probability": 0.4685,
-      "volume": 328157.22181400005,
+      "yes_probability": 0.392,
+      "volume": 329107.351813,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 50,
       "direction": "down",
@@ -41,8 +41,8 @@
     {
       "question": "Will Solana dip to $30 by December 31, 2026?",
       "slug": "will-solana-dip-to-30-by-december-31-2026-from-june-8-181",
-      "yes_probability": 0.059,
-      "volume": 187633.64373100002,
+      "yes_probability": 0.0385,
+      "volume": 189825.66726100002,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 30,
       "direction": "down",
@@ -53,7 +53,7 @@
       "question": "Will Solana reach $600 by December 31, 2026?",
       "slug": "will-solana-reach-600-by-december-31-2026",
       "yes_probability": 0.0005,
-      "volume": 193509.77201899997,
+      "volume": 193543.822019,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 600,
       "direction": "up",
@@ -63,8 +63,8 @@
     {
       "question": "Will Solana reach $400 by December 31, 2026?",
       "slug": "will-solana-reach-400-by-december-31-2026",
-      "yes_probability": 0.0025,
-      "volume": 78461.766789,
+      "yes_probability": 0.0015,
+      "volume": 80105.53182999999,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 400,
       "direction": "up",
@@ -74,8 +74,8 @@
     {
       "question": "Will Solana reach $320 by December 31, 2026?",
       "slug": "will-solana-reach-320-by-december-31-2026",
-      "yes_probability": 0.0035,
-      "volume": 129099.74830699999,
+      "yes_probability": 0.003,
+      "volume": 129188.38830699999,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 320,
       "direction": "up",
@@ -86,7 +86,7 @@
       "question": "Will Solana reach $300 by December 31, 2026?",
       "slug": "will-solana-reach-300-by-december-31-2026",
       "yes_probability": 0.0055,
-      "volume": 57732.606461,
+      "volume": 57732.60646099998,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 300,
       "direction": "up",
@@ -107,7 +107,7 @@
     {
       "question": "Will Solana reach $260 by December 31, 2026?",
       "slug": "will-solana-reach-260-by-december-31-2026",
-      "yes_probability": 0.006,
+      "yes_probability": 0.0055,
       "volume": 35738.422265,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 260,
@@ -119,7 +119,7 @@
       "question": "Will Solana reach $240 by December 31, 2026?",
       "slug": "will-solana-reach-240-by-december-31-2026",
       "yes_probability": 0.0015,
-      "volume": 86564.276289,
+      "volume": 86904.28628900001,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 240,
       "direction": "up",
@@ -151,8 +151,8 @@
     {
       "question": "Will Solana reach $180 by December 31, 2026?",
       "slug": "will-solana-reach-180-by-december-31-2026",
-      "yes_probability": 0.009,
-      "volume": 194522.57268599997,
+      "yes_probability": 0.0065,
+      "volume": 195245.462686,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 180,
       "direction": "up",
@@ -162,8 +162,8 @@
     {
       "question": "Will Solana reach $160 by December 31, 2026?",
       "slug": "will-solana-reach-160-by-december-31-2026",
-      "yes_probability": 0.0095,
-      "volume": 224932.636295,
+      "yes_probability": 0.0085,
+      "volume": 225055.07065000004,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 160,
       "direction": "up",
@@ -173,8 +173,8 @@
     {
       "question": "Will Solana dip to $40 by December 31, 2026?",
       "slug": "will-solana-dip-to-40-by-december-31-2026-343-482",
-      "yes_probability": 0.159,
-      "volume": 385952.25295600004,
+      "yes_probability": 0.1125,
+      "volume": 386726.661454,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 40,
       "direction": "down",
@@ -184,8 +184,8 @@
     {
       "question": "Will Solana dip to $20 by December 31, 2026?",
       "slug": "will-solana-dip-to-20-by-december-31-2026-143-365",
-      "yes_probability": 0.0295,
-      "volume": 320259.070983,
+      "yes_probability": 0.025,
+      "volume": 320259.0709829999,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 20,
       "direction": "down",
@@ -202,19 +202,19 @@
     },
     {
       "range": "$400-$600",
-      "probability": 0.002,
+      "probability": 0.001,
       "representative_usd": 500,
       "note": "midpoint"
     },
     {
       "range": "$320-$400",
-      "probability": 0.001,
+      "probability": 0.0015,
       "representative_usd": 360,
       "note": "midpoint"
     },
     {
       "range": "$300-$320",
-      "probability": 0.002,
+      "probability": 0.0025,
       "representative_usd": 310,
       "note": "midpoint"
     },
@@ -226,7 +226,7 @@
     },
     {
       "range": "$260-$280",
-      "probability": 0.0025,
+      "probability": 0.002,
       "representative_usd": 270,
       "note": "midpoint"
     },
@@ -250,54 +250,54 @@
     },
     {
       "range": "$180-$200",
-      "probability": 0.0045,
+      "probability": 0.002,
       "representative_usd": 190,
       "note": "midpoint"
     },
     {
       "range": "$160-$180",
-      "probability": 0.0005,
+      "probability": 0.002,
       "representative_usd": 170,
       "note": "midpoint"
     },
     {
       "range": "$140-$160",
-      "probability": 0.001,
+      "probability": 0,
       "representative_usd": 150,
       "note": "midpoint"
     },
     {
       "range": "$50-$140",
-      "probability": 0.521,
+      "probability": 0.5995,
       "representative_usd": 95,
       "note": "midpoint (status quo zone)"
     },
     {
       "range": "$40-$50",
-      "probability": 0.3095,
+      "probability": 0.2795,
       "representative_usd": 45,
       "note": "midpoint"
     },
     {
       "range": "$30-$40",
-      "probability": 0.1,
+      "probability": 0.074,
       "representative_usd": 35,
       "note": "midpoint"
     },
     {
       "range": "$20-$30",
-      "probability": 0.0295,
+      "probability": 0.0135,
       "representative_usd": 25,
       "note": "midpoint"
     },
     {
       "range": "<$20",
-      "probability": 0.0295,
+      "probability": 0.025,
       "representative_usd": 15,
       "note": "cap × 0.75"
     }
   ],
-  "expected_price_usd": 72.85,
-  "period_return_pct": 21.64,
-  "beta_annualized_pct": 335.63
+  "expected_price_usd": 76.91,
+  "period_return_pct": 27.14,
+  "beta_annualized_pct": 440.06
 }
