@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-11T20:56:47.631Z",
+  "updated_at": "2026-12-12T11:10:00.359Z",
   "indicators": [
     {
       "id": "ma200",
       "name": "BTC vs 200日MA",
-      "value": "$46,550 vs MA $70,021",
+      "value": "$47,694 vs MA $69,877",
       "winter": true,
       "ok": true
     },
     {
       "id": "fng",
       "name": "Fear & Greed",
-      "value": "5 (Extreme Fear)",
+      "value": "7 (Extreme Fear)",
       "winter": true,
       "ok": true
     },
     {
       "id": "funding",
       "name": "BTC Funding Rate",
-      "value": "-0.0038% / 8h",
+      "value": "-0.0027% / 8h",
       "winter": true,
       "ok": true
     },
     {
       "id": "mom30",
       "name": "BTC 30日モメンタム",
-      "value": "-37.1% / 30日",
+      "value": "-33.2% / 30日",
       "winter": true,
       "ok": true
     },
     {
       "id": "mnav",
       "name": "MSTR mNAV",
-      "value": "1.04x",
+      "value": "1.01x",
       "winter": true,
       "ok": true
     },
     {
       "id": "stable",
       "name": "Stablecoin 時価総額",
-      "value": "$281B (30d -2.7%)",
+      "value": "$281B (30d -2.4%)",
       "winter": true,
       "ok": true
     },
     {
       "id": "etf",
       "name": "ETF 純フロー(5日平均)",
-      "value": "+$10113M/日",
+      "value": "+$10034M/日",
       "winter": false,
       "ok": true
     }
