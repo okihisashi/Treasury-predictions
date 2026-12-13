@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T02:57:45.451Z",
+  "updated_at": "2026-12-13T17:49:53.532Z",
   "indicators": [
     {
       "id": "ma200",
       "name": "BTC vs 200日MA",
-      "value": "$47,916 vs MA $69,737",
+      "value": "$47,887 vs MA $69,737",
       "winter": true,
       "ok": true
     },
@@ -18,7 +18,7 @@
     {
       "id": "funding",
       "name": "BTC Funding Rate",
-      "value": "-0.0076% / 8h",
+      "value": "-0.0027% / 8h",
       "winter": true,
       "ok": true
     },
