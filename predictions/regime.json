@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-19T22:12:20.674Z",
+  "updated_at": "2026-12-20T01:00:12.080Z",
   "indicators": [
     {
       "id": "ma200",
       "name": "BTC vs 200日MA",
-      "value": "$47,052 vs MA $68,896",
+      "value": "$46,940 vs MA $68,798",
       "winter": true,
       "ok": true
     },
     {
       "id": "fng",
       "name": "Fear & Greed",
-      "value": "12 (Extreme Fear)",
+      "value": "13 (Extreme Fear)",
       "winter": true,
       "ok": true
     },
     {
       "id": "funding",
       "name": "BTC Funding Rate",
-      "value": "0.0050% / 8h",
+      "value": "0.0042% / 8h",
       "winter": true,
       "ok": true
     },
     {
       "id": "mom30",
       "name": "BTC 30日モメンタム",
-      "value": "-24.0% / 30日",
+      "value": "-20.2% / 30日",
       "winter": true,
       "ok": true
     },
