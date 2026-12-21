@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21T02:09:44.769Z",
+  "updated_at": "2026-12-21T08:58:11.522Z",
   "indicators": [
     {
       "id": "ma200",
       "name": "BTC vs 200日MA",
-      "value": "$45,939 vs MA $68,705",
+      "value": "$45,439 vs MA $68,702",
       "winter": true,
       "ok": true
     },
@@ -18,21 +18,21 @@
     {
       "id": "funding",
       "name": "BTC Funding Rate",
-      "value": "0.0022% / 8h",
+      "value": "0.0072% / 8h",
       "winter": true,
       "ok": true
     },
     {
       "id": "mom30",
       "name": "BTC 30日モメンタム",
-      "value": "-23.6% / 30日",
+      "value": "-24.4% / 30日",
       "winter": true,
       "ok": true
     },
     {
       "id": "mnav",
       "name": "MSTR mNAV",
-      "value": "1.04x",
+      "value": "1.06x",
       "winter": true,
       "ok": true
     },
