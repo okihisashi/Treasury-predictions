@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T06:43:11.574Z",
+  "updated_at": "2026-12-23T05:59:57.136Z",
   "asset": "HYPE",
   "method": "B (probability-weighted, capped extremes)",
   "method_parameters": {
@@ -12,15 +12,15 @@
     "polymarket_event_title": "What price will Hyperliquid hit in 2026?",
     "coingecko_id": "hyperliquid"
   },
-  "current_price_usd": 63.72,
+  "current_price_usd": 66.1,
   "resolution_date": "2027-01-01T00:00:00.000Z",
-  "months_to_resolution": 0.32,
+  "months_to_resolution": 0.29,
   "raw_markets": [
     {
       "question": "Will Hyperliquid dip to $50 by December 31, 2026?",
       "slug": "will-hyperliquid-dip-to-50-by-december-31-2026-from-june-8-456",
-      "yes_probability": 0.05,
-      "volume": 103683.81005,
+      "yes_probability": 0.0345,
+      "volume": 105623.480314,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 50,
       "direction": "down",
@@ -30,8 +30,8 @@
     {
       "question": "Will Hyperliquid dip to $40 by December 31, 2026?",
       "slug": "will-hyperliquid-dip-to-40-by-december-31-2026-from-june-8-272",
-      "yes_probability": 0.0135,
-      "volume": 94662.658238,
+      "yes_probability": 0.014,
+      "volume": 95252.388237,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 40,
       "direction": "down",
@@ -41,7 +41,7 @@
     {
       "question": "Will Hyperliquid dip to $30 by December 31, 2026?",
       "slug": "will-hyperliquid-dip-to-30-by-december-31-2026-from-june-8-794",
-      "yes_probability": 0.014,
+      "yes_probability": 0.0095,
       "volume": 114511.909103,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 30,
@@ -52,8 +52,8 @@
     {
       "question": "Will Hyperliquid reach $200 by December 31, 2026?",
       "slug": "will-hyperliquid-reach-200-by-december-31-2026",
-      "yes_probability": 0.0005,
-      "volume": 113925.110992,
+      "yes_probability": 0.0015,
+      "volume": 114658.060992,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 200,
       "direction": "up",
@@ -63,8 +63,8 @@
     {
       "question": "Will Hyperliquid reach $150 by December 31, 2026?",
       "slug": "will-hyperliquid-reach-150-by-december-31-2026",
-      "yes_probability": 0.0005,
-      "volume": 38008.068742,
+      "yes_probability": 0.0015,
+      "volume": 38674.068742,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 150,
       "direction": "up",
@@ -75,7 +75,7 @@
       "question": "Will Hyperliquid reach $140 by December 31, 2026?",
       "slug": "will-hyperliquid-reach-140-by-december-31-2026",
       "yes_probability": 0.0015,
-      "volume": 8935.720072,
+      "volume": 8941.030072,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 140,
       "direction": "up",
@@ -107,8 +107,8 @@
     {
       "question": "Will Hyperliquid reach $110 by December 31, 2026?",
       "slug": "will-hyperliquid-reach-110-by-december-31-2026",
-      "yes_probability": 0.0025,
-      "volume": 42653.972521,
+      "yes_probability": 0.002,
+      "volume": 44313.222521,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 110,
       "direction": "up",
@@ -118,8 +118,8 @@
     {
       "question": "Will Hyperliquid reach $100 by December 31, 2026?",
       "slug": "will-hyperliquid-reach-100-by-december-31-2026",
-      "yes_probability": 0.0155,
-      "volume": 988092.062045,
+      "yes_probability": 0.013,
+      "volume": 993236.154545,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 100,
       "direction": "up",
@@ -129,8 +129,8 @@
     {
       "question": "Will Hyperliquid dip to $20 by December 31, 2026?",
       "slug": "will-hyperliquid-dip-to-20-by-december-31-2026-588-679",
-      "yes_probability": 0.0055,
-      "volume": 326217.443469,
+      "yes_probability": 0.0035,
+      "volume": 326741.673469,
       "end_date": "2027-01-01T05:00:00Z",
       "target_price": 20,
       "direction": "down",
@@ -174,7 +174,7 @@
   "zones": [
     {
       "range": ">$200",
-      "probability": 0.0005,
+      "probability": 0.0015,
       "representative_usd": 220,
       "note": "cap × 1.1"
     },
@@ -186,7 +186,7 @@
     },
     {
       "range": "$140-$150",
-      "probability": 0.001,
+      "probability": 0,
       "representative_usd": 145,
       "note": "midpoint"
     },
@@ -204,43 +204,43 @@
     },
     {
       "range": "$110-$120",
-      "probability": 0.001,
+      "probability": 0.0005,
       "representative_usd": 115,
       "note": "midpoint"
     },
     {
       "range": "$100-$110",
-      "probability": 0.013,
+      "probability": 0.011,
       "representative_usd": 105,
       "note": "midpoint"
     },
     {
       "range": "$50-$100",
-      "probability": 0.9345,
+      "probability": 0.9525,
       "representative_usd": 75,
       "note": "midpoint (status quo zone)"
     },
     {
       "range": "$40-$50",
-      "probability": 0.0365,
+      "probability": 0.0205,
       "representative_usd": 45,
       "note": "midpoint"
     },
     {
       "range": "$30-$40",
-      "probability": 0,
+      "probability": 0.0045,
       "representative_usd": 35,
       "note": "midpoint"
     },
     {
       "range": "$20-$30",
-      "probability": 0.0085,
+      "probability": 0.006,
       "representative_usd": 25,
       "note": "midpoint"
     },
     {
       "range": "$16-$20",
-      "probability": 0.003,
+      "probability": 0.001,
       "representative_usd": 18,
       "note": "midpoint"
     },
@@ -263,7 +263,7 @@
       "note": "cap × 0.75"
     }
   ],
-  "expected_price_usd": 73.75,
-  "period_return_pct": 15.75,
-  "beta_annualized_pct": 591.76
+  "expected_price_usd": 74.25,
+  "period_return_pct": 12.33,
+  "beta_annualized_pct": 514.74
 }
